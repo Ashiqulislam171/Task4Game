@@ -1,0 +1,299 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0b1020;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.navbar {
+    background: #11182c;
+    padding: 18px 0;
+    border-bottom: 1px solid #26314d;
+}
+
+.navbar-brand {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.navbar-brand:hover {
+    color: #8b9cff;
+}
+
+.settings-btn {
+    background: #28365c;
+    color: white;
+    border: 1px solid #465987;
+    padding: 10px 18px;
+    border-radius: 10px;
+}
+
+.settings-btn:hover {
+    background: #3b4d7d;
+    color: white;
+}
+
+.game-container {
+    max-width: 950px;
+    padding-top: 55px;
+}
+
+.hero-section {
+    margin-bottom: 35px;
+}
+
+.game-label {
+    color: #8b9cff;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.hero-section h1 {
+    font-size: 42px;
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+.hero-section p {
+    color: #9ca9c4;
+}
+
+.game-card {
+    background: #151e34;
+    border: 1px solid #293754;
+    border-radius: 22px;
+    padding: 35px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.battle-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #293754;
+    padding-bottom: 25px;
+}
+
+.player {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.player-icon {
+    font-size: 35px;
+}
+
+.player h5 {
+    margin: 0;
+    font-weight: 700;
+}
+
+.player small {
+    color: #9ca9c4;
+}
+
+.versus,
+.battle-divider {
+    color: #8b9cff;
+    font-weight: 900;
+}
+
+.battle-area {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 35px 0;
+}
+
+.battle-side {
+    text-align: center;
+}
+
+.move-display {
+    width: 120px;
+    height: 120px;
+    background: #202c49;
+    border: 2px solid #465987;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 55px;
+    margin: 0 auto 15px;
+}
+
+.battle-side h6 {
+    font-weight: 700;
+}
+
+.result-area {
+    text-align: center;
+    background: #202c49;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.result-area h2 {
+    font-weight: 800;
+    color: #a5b4fc;
+}
+
+.result-area p {
+    color: #aab6ce;
+    margin: 0;
+}
+
+.move-selection {
+    text-align: center;
+}
+
+.move-selection h5 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.move-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.move-btn {
+    min-width: 145px;
+    padding: 18px;
+    background: #263657;
+    color: white;
+    border: 2px solid #465987;
+    border-radius: 15px;
+    font-size: 30px;
+    transition: 0.2s;
+}
+
+.move-btn span {
+    display: block;
+    font-size: 15px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.move-btn:hover {
+    background: #435b91;
+    border-color: #8b9cff;
+    transform: translateY(-4px);
+}
+
+.reset-btn {
+    display: block;
+    margin: 30px auto 0;
+    background: #6658d3;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.reset-btn:hover {
+    background: #8174f0;
+}
+
+footer {
+    text-align: center;
+    color: #71809e;
+    margin: 35px 0;
+}
+
+/* Settings Modal */
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.settings-card {
+    position: relative;
+    background: #151e34;
+    border: 1px solid #465987;
+    border-radius: 20px;
+    padding: 30px;
+    width: 100%;
+    max-width: 480px;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.settings-card h2 {
+    font-weight: 800;
+}
+
+.settings-card p {
+    color: #aab6ce;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 22px;
+}
+
+.add-move-btn,
+.save-settings-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 12px;
+    font-weight: 700;
+}
+
+.add-move-btn {
+    background: #263657;
+    color: white;
+}
+
+.save-settings-btn {
+    background: #6658d3;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .hero-section h1 {
+        font-size: 30px;
+    }
+
+    .game-card {
+        padding: 20px;
+    }
+
+    .move-display {
+        width: 85px;
+        height: 85px;
+        font-size: 40px;
+    }
+
+    .move-btn {
+        min-width: 110px;
+        padding: 12px;
+    }
+}
